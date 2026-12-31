@@ -1,0 +1,14 @@
+# Office temporary/lock files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+*.tmp
+
+# Power BI backup/temp files and standalone .pbip pointer (companion .Report/.SemanticModel folders not present)
+*.pbix.bak
+*.pbip
+
+# OS / Editor artifacts
+Thumbs.db
+desktop.ini
+.DS_Store
