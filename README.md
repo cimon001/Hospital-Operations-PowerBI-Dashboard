@@ -15,6 +15,18 @@ An end-to-end **Power BI Business Intelligence** project analyzing hospital oper
 
 ---
 
+## Downloads (Power BI File & Datasets)
+
+Because the `.pbix`, `.csv`, and `.xlsx` files exceed GitHub's standard 50 MB file warning threshold, they are hosted directly under [**Release v1.0.0**](https://github.com/cimon001/Hospital-Operations-PowerBI-Dashboard/releases/tag/v1.0.0) for fast, direct download (no Git LFS required):
+
+| File | Size | Description | Download |
+| --- | --- | --- | --- |
+| `Hospital_Operation_Dashboard4.0.pbix` | 60.08 MB | Complete Power BI Desktop dashboard (all 5 pages + embedded data model) | [Download PBIX](https://github.com/cimon001/Hospital-Operations-PowerBI-Dashboard/releases/download/v1.0.0/Hospital_Operation_Dashboard4.0.pbix) |
+| `Hospital_Operation_DataCleanedFile.xlsx` | 88.13 MB | Cleaned working Excel workbook | [Download XLSX](https://github.com/cimon001/Hospital-Operations-PowerBI-Dashboard/releases/download/v1.0.0/Hospital_Operation_DataCleanedFile.xlsx) |
+| `Hospital_Operations_Dataset.Uncleaned.csv` | 52.66 MB | Raw synthetic dataset (`120,000` rows × `40` columns) | [Download CSV](https://github.com/cimon001/Hospital-Operations-PowerBI-Dashboard/releases/download/v1.0.0/Hospital_Operations_Dataset.Uncleaned.csv) |
+
+---
+
 ## Dashboard Previews
 
 > **Note:** The KPI values visible in the screenshots below reflect the slicer state at capture time (**Year & Month: `2026`**, all other slicers set to `All`).
@@ -67,9 +79,6 @@ Analyzes distinct patient counts across medical conditions, condition breakdowns
 ## Repository Structure
 
 ```text
-├── Hospital_Operation_Dashboard4.0.pbix       # Complete Power BI Desktop dashboard (recommended)
-├── Hospital_Operations_Dataset (Uncleaned).csv # Raw synthetic dataset (120,000 rows × 40 columns)
-├── Hospital_Operation_DataCleanedFile.xlsx     # Cleaned working Excel workbook
 ├── Hospital_Operations_Presentation.pptx       # Project presentation slides
 ├── Hospital_Operations_Report.pdf              # Detailed project report (PDF)
 ├── Hospital_Operations_Report (1).docx         # Detailed project report (Word)
@@ -81,6 +90,11 @@ Analyzes distinct patient counts across medical conditions, condition breakdowns
 │   └── 5.png                                   # Page 5: Disease by Patient Analysis
 ├── .gitignore
 └── README.md
+
+Hosted in GitHub Release v1.0.0 (large files):
+├── Hospital_Operation_Dashboard4.0.pbix        # Complete Power BI Desktop dashboard (60.08 MB)
+├── Hospital_Operation_DataCleanedFile.xlsx     # Cleaned working Excel workbook (88.13 MB)
+└── Hospital_Operations_Dataset.Uncleaned.csv   # Raw synthetic dataset (52.66 MB)
 ```
 
 ---
@@ -153,11 +167,11 @@ DIVIDE(
 
 ## How to Use
 
-1. Download or clone this repository (no Git LFS required — all files are directly downloadable).
+1. Download `Hospital_Operation_Dashboard4.0.pbix` from [**Release v1.0.0**](https://github.com/cimon001/Hospital-Operations-PowerBI-Dashboard/releases/tag/v1.0.0) (along with the CSV/Excel datasets if you want to explore the source data).
 2. Install **Microsoft Power BI Desktop** (Windows).
 3. Open `Hospital_Operation_Dashboard4.0.pbix`.
 4. Use the sidebar navigation buttons and top slicers to explore all 5 dashboard pages.
-5. Check `Hospital_Operations_Report.pdf` and `Hospital_Operations_Presentation.pptx` for full project documentation and presentation slides.
+5. Check `Hospital_Operations_Report.pdf` and `Hospital_Operations_Presentation.pptx` in the repository for full project documentation and presentation slides.
 
 ---
 
